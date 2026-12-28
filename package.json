@@ -23,27 +23,27 @@
     "@tailwindcss/postcss": "^4.3.5",
     "autoprefixer": "^10.7.1",
     "clsx": "^2.1.1",
-    "expo": "~59.0.0",
+    "expo": "~59.0.7",
     "expo-gl": "^58.0.4",
     "expo-haptics": "^58.0.8",
     "expo-status-bar": "~58.0.6",
-    "lucide-react": "^1.89.0",
+    "lucide-react": "^1.96.0",
     "postcss": "^8.5.34",
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "react-native": "^0.89.0",
-    "react-native-gesture-handler": "~3.5.1",
-    "react-native-reanimated": "^4.8.1",
-    "react-native-web": "^0.21.4",
+    "react-native-gesture-handler": "~3.5.2",
+    "react-native-reanimated": "^4.9.0",
+    "react-native-web": "^0.22.0",
     "tailwind-merge": "^3.7.3",
     "tailwindcss": "^4.3.3",
-    "three": "^0.187.0"
+    "three": "^0.188.0"
   },
   "devDependencies": {
     "eslint-plugin-expo": "1.2.1",
-    "oxfmt": "0.82.0",
-    "oxlint": "1.97.0",
-    "typescript": "7.0.2"
+    "oxfmt": "0.84.0",
+    "oxlint": "1.99.0",
+    "typescript": "7.1.2"
   },
   "overrides": {
     "minimatch@10": "^11.0.13"
